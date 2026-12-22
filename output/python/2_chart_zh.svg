@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#ffffff" d="M0 174H1024V850H0Z"/>
+  </g>
+  <g id="chart-bars">
+    <path fill="#4878ff" d="M144 511H266V777H144Z"/>
+    <path fill="#2fb17d" d="M348 550H470V777H348Z"/>
+    <path fill="#ffaa00" d="M554 421H676V777H554Z"/>
+    <path fill="#ff575d" d="M758 312H880V777H758Z"/>
+  </g>
+  <g id="chart-axes">
+    <path fill="#1c2943" d="M101 297H105V744H942V748H101Z"/>
+  </g>
+  <g id="chart-title" fill="#1c2943" font-family="'Noto Sans CJK JP','Yu Gothic',sans-serif" font-size="17">
+    <text x="512" y="243" text-anchor="middle" font-size="38" font-weight="700" letter-spacing="1" data-ocr="飲料店每月銷量">飲料店每月銷量</text>
+  </g>
+  <g id="value-labels" fill="#1c2943" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="400" text-anchor="middle">
+    <text x="205" y="510" data-ocr="42">42</text>
+    <text x="409" y="550" data-ocr="35">35</text>
+    <text x="615" y="405" data-ocr="58">58</text>
+    <text x="819" y="310" data-ocr="76">76</text>
+  </g>
+  <g id="month-labels" fill="#1c2943" font-family="'Noto Sans CJK JP','Yu Gothic',sans-serif" font-size="30" font-weight="400" text-anchor="middle">
+    <text x="210" y="797" data-ocr="一月">一月</text>
+    <text x="409" y="797" data-ocr="二月">二月</text>
+    <text x="615" y="797" data-ocr="三月">三月</text>
+    <text x="814" y="797" data-ocr="四月">四月</text>
+  </g>
+</svg>

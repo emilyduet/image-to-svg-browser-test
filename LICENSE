@@ -1,0 +1,12 @@
+Copyright (c) 2026 EmilyDuet
+
+Unless noted below, everything in this repository is licensed under the
+Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0).
+
+Legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Please credit "EmilyDuet" and link to https://github.com/emilyduet/image-to-svg-browser-test
+Commercial use is not permitted without permission.
+
+Exception: tools/run_test.py is adapted from infer_hf.py in
+https://github.com/baidu/Unlimited-SVG, which is licensed under the MIT License.

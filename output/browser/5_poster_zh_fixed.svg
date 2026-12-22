@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#b9271e" d="M139 0H885V1024H139Z"/>
+  </g>
+  <g id="title" font-size="15">
+    <text x="195" y="175" fill="#fff" font-family="'Noto Sans CJK JP','Yu Gothic','Hiragino Kaku Gothic ProN',sans-serif" font-size="80" font-weight="700" letter-spacing="1" data-ocr="冬至湯圓">冬至湯圓</text>
+    <text x="195" y="250" fill="#ffd64d" font-family="'Noto Sans CJK JP','Yu Gothic','Hiragino Kaku Gothic ProN',sans-serif" font-size="40" letter-spacing="1" data-ocr="買一送一">買一送一</text>
+  </g>
+  <g id="bowl">
+    <path fill="#fff" d="M241 593C241 549 361 512 512 512S783 549 783 593C783 721 678 817 512 817S241 721 241 593Z"/>
+    <path fill="#f1efe9" d="M241 593H783C783 721 678 817 512 817S241 721 241 593Z"/>
+    <ellipse fill="#e6af7b" cx="512" cy="595" rx="236" ry="64"/>
+  </g>
+  <g id="bowl-ornaments">
+    <circle fill="#fff" cx="418" cy="584" r="40"/>
+    <circle fill="#fff" cx="586" cy="581" r="40"/>
+    <circle fill="#ffb9c9" cx="502" cy="602" r="40"/>
+    <circle fill="#ffb9c9" cx="651" cy="601" r="34"/>
+  </g>
+  <g id="welcome-text" fill="#fff" font-size="15">
+    <text x="512" y="910" text-anchor="middle" font-family="'Noto Sans CJK JP','Yu Gothic','Hiragino Kaku Gothic ProN',sans-serif" font-size="40" font-weight="400" data-ocr="每日 11:00 開賣">每日 11:00 開賣</text>
+  </g>
+  <g id="publisher-text" fill="#ffd64d" font-size="15">
+    <text x="512" y="973" text-anchor="middle" font-family="'Noto Serif CJK JP','Yu Mincho','Hiragino Mincho ProN',serif" font-size="31" letter-spacing="1" data-ocr="賣完為止">賣完為止</text>
+  </g>
+</svg>

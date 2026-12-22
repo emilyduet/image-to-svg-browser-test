@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <clipPath id="canvas-clip">
+      <rect width="750" height="1024" x="141"/>
+    </clipPath>
+  </defs>
+  <g id="background">
+    <rect width="750" height="1024" fill="#b3261e" x="141"/>
+  </g>
+  <g id="sun">
+    <circle cx="745" cy="139" r="82" fill="#ffdc50"/>
+  </g>
+  <g id="text" clip-path="url(#canvas-clip)" font-family="'Noto Sans CJK JP','Yu Gothic','Hiragino Kaku Gothic ProN',sans-serif" font-size="14">
+    <text x="199" y="174" font-size="70" font-weight="400" letter-spacing="1" fill="#fff" data-ocr="冬至湯圓">冬至湯圓</text>
+    <text x="199" y="249" font-size="38" font-weight="400" letter-spacing="1" fill="#ffdc50" data-ocr="買一送一">買一送一</text>
+    <text x="375" y="910" font-size="38" font-weight="400" letter-spacing="1" fill="#fff" data-ocr="每日 11:00 開賣">每日 11:00 開賣</text>
+    <text x="450" y="972" font-size="30" font-weight="400" letter-spacing="1" fill="#ffdc50" data-ocr="賣完為止">賣完為止</text>
+  </g>
+  <g id="bowl">
+    <path d="M243 594C243 548 368 512 512 512 656 512 782 548 782 594 782 730 680 819 512 819 345 819 243 730 243 594Z" fill="#f3f2ed"/>
+    <path d="M243 594C243 548 368 512 512 512 656 512 782 548 782 594Z" fill="#fff"/>
+    <ellipse cx="512" cy="594" rx="233" ry="64" fill="#e9b17b"/>
+  </g>
+  <g id="bowl-ornaments">
+    <circle cx="420" cy="594" r="38" fill="#fff"/>
+    <circle cx="501" cy="604" r="38" fill="#ffc0d0"/>
+    <circle cx="587" cy="593" r="38" fill="#fff"/>
+    <circle cx="652" cy="604" r="33" fill="#ffc0d0"/>
+  </g>
+</svg>

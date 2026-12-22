@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#ffffff" d="M0 174H1024V850H0Z"/>
+  </g>
+  <g id="chart-axes">
+    <path fill="#555555" d="M101 265H105V745H942V749H101Z"/>
+  </g>
+  <g id="visitor-trend">
+    <path fill="#8047ff" d="M152 565 332 456 512 616 690 400 871 310 874 316 694 406 513 625 332 465 156 571Z"/>
+  </g>
+  <g id="visitor-markers" fill="#8047ff">
+    <circle cx="154" cy="567" r="12"/>
+    <circle cx="333" cy="460" r="12"/>
+    <circle cx="512" cy="620" r="12"/>
+    <circle cx="692" cy="403" r="12"/>
+    <circle cx="871" cy="313" r="12"/>
+  </g>
+  <g id="chart-title" fill="#1a1a1a" font-family="Arial, Helvetica, sans-serif" font-size="13">
+    <text x="512" y="246" text-anchor="middle" font-size="44" font-weight="500" data-ocr="Weekly Website Visitors">Weekly Website Visitors</text>
+  </g>
+  <g id="visitor-labels" fill="#1a1a1a" font-family="Arial, Helvetica, sans-serif" font-size="33" text-anchor="middle">
+    <text x="154" y="542" data-ocr="12">12</text>
+    <text x="333" y="449" data-ocr="19">19</text>
+    <text x="512" y="595" data-ocr="8">8</text>
+    <text x="691" y="396" data-ocr="23">23</text>
+    <text x="870" y="299" data-ocr="30">30</text>
+  </g>
+  <g id="category-labels" fill="#1a1a1a" font-family="Arial, Helvetica, sans-serif" font-size="33" text-anchor="middle">
+    <text x="154" y="794" data-ocr="Mon">Mon</text>
+    <text x="333" y="794" data-ocr="Tue">Tue</text>
+    <text x="512" y="794" data-ocr="Wed">Wed</text>
+    <text x="691" y="794" data-ocr="Thu">Thu</text>
+    <text x="870" y="794" data-ocr="Fri">Fri</text>
+  </g>
+</svg>

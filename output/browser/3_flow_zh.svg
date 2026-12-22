@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <path id="arrow" d="M0 324H49V316L68 326 49 337V328H0Z"/>
+  </defs>
+  <g id="background">
+    <path fill="#fff" d="M0 324H1024V700H0Z"/>
+  </g>
+  <g id="flow-arrows" fill="#292735" font-size="13">
+    <use href="#arrow" transform="translate(242 187)"/>
+    <use href="#arrow" transform="translate(509 187)"/>
+    <path d="M775 514H819V518H775Z"/>
+  </g>
+  <g id="invoice-boxes" stroke="#292735" stroke-width="3">
+    <rect x="51" y="470" width="184" height="93" rx="17" fill="#cce2ff"/>
+    <rect x="318" y="470" width="184" height="93" rx="17" fill="#fff1b5"/>
+    <rect x="584" y="470" width="188" height="93" rx="17" fill="#cef4df"/>
+    <rect x="819" y="470" width="188" height="93" rx="17" fill="#ffd1cc"/>
+  </g>
+  <g id="diagram-text" fill="#292735" font-family="'Noto Sans CJK JP', 'Yu Gothic', 'Microsoft JhengHei', sans-serif" text-anchor="middle" font-size="13">
+    <text x="512" y="392" font-size="32" font-weight="700" data-ocr="網路訂單處理流程">網路訂單處理流程</text>
+    <g font-size="29" font-weight="700">
+      <text x="143" y="527" data-ocr="收到訂單">收到訂單</text>
+      <text x="410" y="527" data-ocr="確認付款">確認付款</text>
+      <text x="678" y="527" data-ocr="包裹商品">包裹商品</text>
+      <text x="903" y="527" data-ocr="寄出">寄出</text>
+    </g>
+    <text x="512" y="638" fill="#6b6b7b" font-size="25" data-ocr="付款失敗就通知客人">付款失敗就通知客人</text>
+  </g>
+</svg>

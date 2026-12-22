@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <g id="background">
+    <path fill="#ffffff" d="M0 0H1024V1024H0Z"/>
+  </g>
+  <g id="circular-backdrop">
+    <circle cx="512" cy="510" r="460" fill="#ffe3b4"/>
+  </g>
+  <g id="straw">
+    <path fill="#303e60" d="M515 288 566 115H614L571 288Z"/>
+  </g>
+  <g id="cup">
+    <path fill="#f3d7b6" d="M330 320H691L633 840C630 870 617 882 592 882H432C404 882 388 870 384 840Z"/>
+  </g>
+  <g id="drink">
+    <path fill="#c58a5b" d="M344 435H678L640 840C637 870 622 882 592 882H432C404 882 388 870 384 840Z"/>
+  </g>
+  <g id="cup-rim">
+    <path fill="#ff6945" d="M331 287H693C708 287 721 299 721 314 721 330 708 342 693 342H331C316 342 303 330 303 314 303 299 316 287 331 287Z"/>
+  </g>
+  <g id="eyes" fill="#303e60">
+    <circle cx="456" cy="550" r="18"/>
+    <circle cx="567" cy="550" r="18"/>
+  </g>
+  <g id="smile">
+    <path fill="#303e60" d="M471 587C474 584 479 585 482 588 492 599 502 605 512 605 522 605 533 599 542 588 545 585 550 584 553 587 557 590 557 595 554 598 542 613 527 620 512 620 497 620 482 613 470 598 467 595 468 590 471 587Z"/>
+  </g>
+  <g id="drink-circles" fill="#3d2418">
+    <circle cx="471" cy="752" r="31"/>
+    <circle cx="554" cy="752" r="31"/>
+    <circle cx="435" cy="802" r="31"/>
+    <circle cx="512" cy="829" r="31"/>
+    <circle cx="589" cy="812" r="31"/>
+  </g>
+</svg>
