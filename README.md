@@ -61,6 +61,8 @@
 
 ## 影片
 
+1 分鐘實測影片：<https://www.youtube.com/shorts/eJMf1pgRNtk>
+
 EmilyDuet 頻道：<https://www.youtube.com/channel/UC3T-DiCgDp4_JdcTGE6ZIFQ>
 
 ## 原專案與授權
